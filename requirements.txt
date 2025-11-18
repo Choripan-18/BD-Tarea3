@@ -1,0 +1,9 @@
+sentence-transformers>=2.2.2
+torch>=1.12.0
+pymongo>=4.0.0
+spacy
+nltk
+unidecode
+pandas
+joblib
+scikit-learn
