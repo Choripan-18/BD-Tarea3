@@ -36,7 +36,7 @@ def main():
 
     model = None
     if SentenceTransformer is None:
-        logging.error("sentence-transformers no está instalado. Instálalo o usa --skip-embed")
+        logging.error("sentence-transformers no está instalado.")
         raise SystemExit(1)
     logging.info("Cargando modelo de embeddings: %s", args.model)
     model = SentenceTransformer(args.model)
